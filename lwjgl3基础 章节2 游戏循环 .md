@@ -2,8 +2,6 @@
 
 在本章中，我们将通过创建游戏循环来开始开发我们的游戏引擎。游戏循环是每个游戏的核心组成部分。它基本上是一个无限循环，负责定期处理用户输入、更新游戏状态和渲染到屏幕。
 
-你可以在这里找到本章的完整源代码[here](https://github.com/lwjglgamedev/lwjglbook/chapter-02).
-
 ## 基础
 
 以下片段显示了游戏循环的结构：
@@ -402,5 +400,3 @@ public class Main implements IAppLogic {
 ```
 
 我们只是创建实例并在方法Engine中启动它。main该类Main还实现了IAppLogic现在只是空的接口。
-
-[Next chapter](../chapter-03/chapter-03.md)
