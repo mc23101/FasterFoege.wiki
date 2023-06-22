@@ -12,21 +12,21 @@ A coordinate system is a system which employs one or more numbers, that is, one 
 
 In the Cartesian coordinate system, for two dimensions, a coordinate is defined by two numbers that measure the signed distance to two perpendicular axes, x and y.
 
-![Cartesian Coordinate System](cartesian_coordinate_system.png) 
+![Cartesian Coordinate System](img\chapter 03\cartesian_coordinate_system.png) 
 
 Continuing with the map analogy, coordinate systems define an origin. For geographic coordinates the origin is set to the point where the equator and the zero meridian cross. Depending on where we set the origin, coordinates for a specific point are different. A coordinate system may also define the orientation of the axis. In the previous figure, the x coordinate increases as long as we move to the right and the y coordinate increases as we move upwards. But we could also define an alternative Cartesian coordinate system with different axis orientation in which we would obtain different coordinates.
 
-![Alternative Cartesian Coordinate System](alt_cartesian_coordinate_system.png)
+![Alternative Cartesian Coordinate System](img\chapter 03\alt_cartesian_coordinate_system.png)
 
 As you can see we need to define some arbitrary parameters, such as the origin and the axis orientation in order to give the appropriate meaning to the pair of numbers that constitute a coordinate. We will refer to that coordinate system with the set of arbitrary parameters as the coordinate space. In order to work with a set of coordinates we must use the same coordinate space. The good news is that we can transform coordinates from one space to another just by performing translations and rotations.
 
 If we are dealing with 3D coordinates we need an additional axis, the z axis. 3D coordinates will be formed by a set of three numbers (x, y, z). 
 
-![3D Cartesian Coordinate System](3d_cartesian_coordinate_system.png)
+![3D Cartesian Coordinate System](img\chapter 03\3d_cartesian_coordinate_system.png)
 
 As in 2D Cartesian coordinate spaces we can change the orientation of the axes in 3D coordinate spaces as long as the axes are perpendicular. The next figure shows another 3D coordinate space.
 
-![Alternative 3D Cartesian Coordinate System](alt_3d_cartesian_coordinate_system.png)
+![Alternative 3D Cartesian Coordinate System](img\chapter 03\alt_3d_cartesian_coordinate_system.png)
 
 3D coordinates can be classified in two types: left handed and right handed. How do you know which type it is? Take your hand and form a “L” between your thumb and your index fingers, the middle finger should point in a direction perpendicular to the other two. The thumb should point to the direction where the x axis increases, the index finger should point where the y axis increases and the middle finger should point where the z axis increases. If you are able to do that with your left hand, then its left handed, if you need to use your right hand is right-handed.
 
@@ -44,7 +44,7 @@ We will also need to restrict the range of the 3D space that is shown, which is 
 
 The following picture shows OpenGL coordinates, (the z axis is perpendicular to the screen) and coordinates are between -1 and +1.
 
-![OpenGL coordinates](opengl_coordinates.png)
+![OpenGL coordinates](img\chapter 03\opengl_coordinates.png)
 
 ## Your first triangle
 
@@ -305,7 +305,7 @@ public class Main implements IAppLogic {
 
 In the `init` method, we define an array of floats that contain the coordinates of the vertices of a triangle.As you can see there’s no structure in that array, we just dump there all the coordinates As it is right now, OpenGL cannot know the structure of that data. It’s just a sequence of floats. The following picture depicts the triangle in our coordinate system.
 
-![Triangle](triangle_coordinates.png)
+![Triangle](img\chapter 03\triangle_coordinates.png)
 
 The class that defines the structure of that data and loads it in the GPU is the `Mesh` class which is defined like this:
 ```java
@@ -475,7 +475,7 @@ public class Render {
 
  The `render` method starts by clearing the framebuffer and setting the view port (by calling the `glViewport` method) to the window dimensions. That is, we set the rendering area to those dimensions (This does not need to be done for every frame, but if we want toi support window resizing we can do it this way to adapt to potential changes in each frame). After that we just invoke the `render` method over the`SceneRender` instance. And, that’s all! If you followed the steps carefully you will see something like this:
 
-![Triangle game](triangle_window.png)
+![Triangle game](img\chapter 03\triangle_window.png)
 
 Our first triangle! You may think that this will not make it into the top ten game list, and you will be totally right. You may also think that this has been too much work for drawing a boring triangle. But keep in mind that we are introducing key concepts and preparing the base infrastructure to do more complex things. Please be patient and continue reading.
 
