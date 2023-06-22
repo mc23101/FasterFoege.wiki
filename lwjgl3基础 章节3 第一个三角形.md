@@ -10,21 +10,21 @@ A coordinate system is a system which employs one or more numbers, that is, one 
 
 In the Cartesian coordinate system, for two dimensions, a coordinate is defined by two numbers that measure the signed distance to two perpendicular axes, x and y.
 
-![](.\img\chapter 03\cartesian_coordinate_system.png) 
+![](.\img\chapter03\cartesian_coordinate_system.png) 
 
 Continuing with the map analogy, coordinate systems define an origin. For geographic coordinates the origin is set to the point where the equator and the zero meridian cross. Depending on where we set the origin, coordinates for a specific point are different. A coordinate system may also define the orientation of the axis. In the previous figure, the x coordinate increases as long as we move to the right and the y coordinate increases as we move upwards. But we could also define an alternative Cartesian coordinate system with different axis orientation in which we would obtain different coordinates.
 
-![Alternative Cartesian Coordinate System](img\chapter 03\alt_cartesian_coordinate_system.png)
+![Alternative Cartesian Coordinate System](img\chapter03\alt_cartesian_coordinate_system.png)
 
 As you can see we need to define some arbitrary parameters, such as the origin and the axis orientation in order to give the appropriate meaning to the pair of numbers that constitute a coordinate. We will refer to that coordinate system with the set of arbitrary parameters as the coordinate space. In order to work with a set of coordinates we must use the same coordinate space. The good news is that we can transform coordinates from one space to another just by performing translations and rotations.
 
 If we are dealing with 3D coordinates we need an additional axis, the z axis. 3D coordinates will be formed by a set of three numbers (x, y, z). 
 
-![3D Cartesian Coordinate System](img\chapter 03\3d_cartesian_coordinate_system.png)
+![3D Cartesian Coordinate System](img\chapter03\3d_cartesian_coordinate_system.png)
 
 As in 2D Cartesian coordinate spaces we can change the orientation of the axes in 3D coordinate spaces as long as the axes are perpendicular. The next figure shows another 3D coordinate space.
 
-![Alternative 3D Cartesian Coordinate System](img\chapter 03\alt_3d_cartesian_coordinate_system.png)
+![Alternative 3D Cartesian Coordinate System](img\chapter03\alt_3d_cartesian_coordinate_system.png)
 
 3D coordinates can be classified in two types: left handed and right handed. How do you know which type it is? Take your hand and form a “L” between your thumb and your index fingers, the middle finger should point in a direction perpendicular to the other two. The thumb should point to the direction where the x axis increases, the index finger should point where the y axis increases and the middle finger should point where the z axis increases. If you are able to do that with your left hand, then its left handed, if you need to use your right hand is right-handed.
 
