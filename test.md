@@ -1,1 +1,0 @@
-![](img/test_1.png)
