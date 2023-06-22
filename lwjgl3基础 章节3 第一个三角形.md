@@ -14,21 +14,21 @@ In the Cartesian coordinate system, for two dimensions, a coordinate is defined 
 
 Continuing with the map analogy, coordinate systems define an origin. For geographic coordinates the origin is set to the point where the equator and the zero meridian cross. Depending on where we set the origin, coordinates for a specific point are different. A coordinate system may also define the orientation of the axis. In the previous figure, the x coordinate increases as long as we move to the right and the y coordinate increases as we move upwards. But we could also define an alternative Cartesian coordinate system with different axis orientation in which we would obtain different coordinates.
 
-![Alternative Cartesian Coordinate System](img\chapter03\alt_cartesian_coordinate_system.png)
+![](./img/chapter03alt_cartesian_coordinate_system.png)
 
 As you can see we need to define some arbitrary parameters, such as the origin and the axis orientation in order to give the appropriate meaning to the pair of numbers that constitute a coordinate. We will refer to that coordinate system with the set of arbitrary parameters as the coordinate space. In order to work with a set of coordinates we must use the same coordinate space. The good news is that we can transform coordinates from one space to another just by performing translations and rotations.
 
 If we are dealing with 3D coordinates we need an additional axis, the z axis. 3D coordinates will be formed by a set of three numbers (x, y, z). 
 
-![3D Cartesian Coordinate System](img\chapter03\3d_cartesian_coordinate_system.png)
+![3D Cartesian Coordinate System](./img/chapter03/3d_cartesian_coordinate_system.png)
 
 As in 2D Cartesian coordinate spaces we can change the orientation of the axes in 3D coordinate spaces as long as the axes are perpendicular. The next figure shows another 3D coordinate space.
 
-![Alternative 3D Cartesian Coordinate System](img\chapter03\alt_3d_cartesian_coordinate_system.png)
+![Alternative 3D Cartesian Coordinate System](./img/chapter03/alt_3d_cartesian_coordinate_system.png)
 
 3D coordinates can be classified in two types: left handed and right handed. How do you know which type it is? Take your hand and form a “L” between your thumb and your index fingers, the middle finger should point in a direction perpendicular to the other two. The thumb should point to the direction where the x axis increases, the index finger should point where the y axis increases and the middle finger should point where the z axis increases. If you are able to do that with your left hand, then its left handed, if you need to use your right hand is right-handed.
 
-![Right Handed vs Left Handed](righthanded_lefthanded.png) 
+![Right Handed vs Left Handed](./img/chapter03/righthanded_lefthanded.png) 
 
 2D coordinate spaces are all equivalent since by applying rotation we can transform from one to another. 3D coordinate spaces, on the contrary, are not all equal. You can only transform from one to another by applying rotation if they both have the same handedness, that is, if both are left handed or right handed.
 
@@ -42,7 +42,7 @@ We will also need to restrict the range of the 3D space that is shown, which is 
 
 The following picture shows OpenGL coordinates, (the z axis is perpendicular to the screen) and coordinates are between -1 and +1.
 
-![OpenGL coordinates](img\chapter 03\opengl_coordinates.png)
+![OpenGL coordinates](./img/chapter03/opengl_coordinates.png)
 
 ## Your first triangle
 
@@ -52,11 +52,11 @@ The sequence of steps that ends up drawing a 3D representation into your 2D scre
 
 The graphics pipeline was composed of these steps:
 
-![Graphics Pipeline](rendering_pipeline.png)
+![Graphics Pipeline](./img/chapter03/rendering_pipeline.png)
 
 OpenGL 2.0 introduced the concept of programmable pipeline. In this model, the different steps that compose the graphics pipeline can be controlled or programmed by using a set of specific programs called shaders. The following picture depicts a simplified version of the OpenGL programmable pipeline:
 
-![Programmable pipeline](rendering_pipeline_2.png)
+![Programmable pipeline](./img/chapter03/rendering_pipeline_2.png)
 
 The rendering starts taking as its input a list of vertices in the form of Vertex Buffers. But, what is a vertex? A vertex is any data structure that cam be used as an input to render a scene. By now you can think as a structure that describes a point in 2D or 3D space. And how do you describe a point in a 3D space? By specifying its x, y and z coordinates. And what is a Vertex Buffer? A Vertex Buffer is another data structure that packs all the vertices that need to be rendered, by using vertex arrays, and makes that information available to the shaders in the graphics pipeline.
 
@@ -473,7 +473,7 @@ public class Render {
 
  The `render` method starts by clearing the framebuffer and setting the view port (by calling the `glViewport` method) to the window dimensions. That is, we set the rendering area to those dimensions (This does not need to be done for every frame, but if we want toi support window resizing we can do it this way to adapt to potential changes in each frame). After that we just invoke the `render` method over the`SceneRender` instance. And, that’s all! If you followed the steps carefully you will see something like this:
 
-![Triangle game](img\chapter 03\triangle_window.png)
+![Triangle game](./img/chapter03/triangle_window.png)
 
 Our first triangle! You may think that this will not make it into the top ten game list, and you will be totally right. You may also think that this has been too much work for drawing a boring triangle. But keep in mind that we are introducing key concepts and preparing the base infrastructure to do more complex things. Please be patient and continue reading.
 
