@@ -49,3 +49,10 @@ Mixin提供了一个[注解处理器](https://github.com/SpongePowered/Mixin/wik
 通过由[DemonWav](https://github.com/demonwav)开发的[Minecraft Development for IntelliJ IDEA](https://plugins.jetbrains.com/idea/plugin/8327)插件，可以获得在IntelliJ IDEA中与**Mixin**一起使用的增强功能。
 
 ### Mixin中文wiki
+
+#### Mixin介绍
+
+按顺序阅读这些主题旨在提供对Mixin功能的概述，从基础知识开始逐步深入到更复杂的主题。建议您在开始使用Mixins之前阅读所有这些主题。
+
+- [Mixin简介 - 理解Mixin架构]()
+- 
