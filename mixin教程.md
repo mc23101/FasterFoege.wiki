@@ -20,7 +20,7 @@ Mixin二进制文件可通过[Jenkins](https://jenkins.liteloader.com/view/Other
 * https://repo.spongepowered.org/repository/maven-public/ - SNAPHOT和RELEASE版本
 * https://files.minecraftforge.net/maven/ - 只有RELEASE版本
 
-### 工具
+### 开发工具
 
 Mixin提供了一个[注解处理器](https://github.com/SpongePowered/Mixin/wiki/Using-the-Mixin-Annotation-Processor)，用于处理混淆任务。它在编译时工作，为您的工具链生成混淆映射，以供应用。
 
@@ -34,23 +34,18 @@ Mixin提供了一个[注解处理器](https://github.com/SpongePowered/Mixin/wik
 
 1. 运行`gradle build`命令来导入mixin.jar包。
 2. 打开Eclipse项目的属性，然后导航到`Java Compiler`-> `Annotation Processing` -> `Factory Path`  
-3. Check the `Enable project specific settings` checkbox
-4. Click the `Add External JARs` button and select the generated mixin jar with
- the suffix **-processor** (hint: it should be in `Mixin/build/libs`)
-5. Navigate up one level to `Java Compiler` -> `Annotation Processing`
-6. Check the `Enable project specific settings` checkbox
-7. Check the `Enable annotation processing` checkbox
-8. Click the `New...` button next to the `Processor options` box
- * Set `Key` to **reobfSrgFile**
- * Set `Value` to the fully-qualified path to the `mcp-srg.srg` file (the
-   location of the mapping file varies by platform, if you are unsure where to
-   find it please follow the discord link below). 
-9. Click `OK` to apply the changes
+3. 勾选`Enable project specific settings` 复选框
+4. 点击`Add External JARs`按钮，然后选择带有后缀**-processor**的生成的mixin.jar文件（提示：应该在`Mixin/build/libs`目录下）
+5. 在当前页面导航到上一级 `Java Compiler` -> `Annotation Processing`
+6. 勾选 `Enable project specific settings` 复选框
+7. 勾选 `Enable annotation processing` 复选框
+8. 点击  `Processor options` 旁边的`New...`按钮
+ * 将`键（Key）`设置为 **reobfSrgFile**
+ * 将`值（Value）`设置为`mcp-srg.srg`文件的完全限定路径（映射文件的位置因平台而异，如果您不确定其位置，请点击下面的Discord链接进行查找）。
+9. 点击应用这些改变.
 
 ### 与IDEA集成
 
-Enhanced functionality for working with **Mixin** in IntelliJ IDEA is available
-via the [Minecraft Development for IntelliJ IDEA](https://plugins.jetbrains.com/idea/plugin/8327)
-plugin developed by [DemonWav](https://github.com/demonwav).  
+通过由[DemonWav](https://github.com/demonwav)开发的[Minecraft Development for IntelliJ IDEA](https://plugins.jetbrains.com/idea/plugin/8327)插件，可以获得在IntelliJ IDEA中与**Mixin**一起使用的增强功能。
 
 ### Mixin中文wiki
