@@ -54,5 +54,5 @@ Mixin提供了一个[注解处理器](https://github.com/SpongePowered/Mixin/wik
 
 按顺序阅读这些主题旨在提供对Mixin功能的概述，从基础知识开始逐步深入到更复杂的主题。建议您在开始使用Mixins之前阅读所有这些主题。
 
-- [Mixin简介 - 理解Mixin架构]()
+- [Mixin简介 - 理解Mixin架构](https://github.com/mc23101/FasterFoege/wiki/mixin%E6%95%99%E7%A8%8B1-%E7%AE%80%E4%BB%8B)
 - 
