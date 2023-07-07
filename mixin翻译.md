@@ -7,21 +7,18 @@
 
 ### 文档
 
-The main documentation for **Mixin** can be found in the
-[Wiki](https://github.com/SpongePowered/Mixin/wiki).
+**Mixin**的英文文档可以在 [Wiki](https://github.com/SpongePowered/Mixin/wiki)中查看。
 
-Additional documentation for individual features and annotations can be found in
-the extensive [Javadoc](http://jenkins.liteloader.com/job/Mixin/javadoc/). For
-additional help use the channel [`#mixin` on the Sponge Discord Server](https://discord.gg/tBcwxz2).
+关于各个特性和注释的附加文档可以在 扩展的[Javadoc](http://jenkins.liteloader.com/job/Mixin/javadoc/)**中查看**。
 
-### Binaries
+其他帮助请使用使用频道 [`#mixin` on the Sponge Discord Server](https://discord.gg/tBcwxz2).
 
-Mixin binaries are available via [Jenkins](https://jenkins.liteloader.com/view/Other/job/Mixin/)
-and are published to the following maven repositories:
+### 二进制文件
 
-* https://repo.spongepowered.org/repository/maven-public/ - SNAPHOTs and RELEASE
-  builds
-* https://files.minecraftforge.net/maven/ - RELEASE builds only
+Mixin二进制文件可通过[Jenkins](https://jenkins.liteloader.com/view/Other/job/Mixin/)获得。并发布到以下maven存储库:
+
+* https://repo.spongepowered.org/repository/maven-public/ - SNAPHOT和RELEASE版本
+* https://files.minecraftforge.net/maven/ - 只有RELEASE版本
 
 ### Tooling
 
