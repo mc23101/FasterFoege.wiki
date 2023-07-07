@@ -30,13 +30,10 @@ Mixin提供了一个[注解处理器](https://github.com/SpongePowered/Mixin/wik
 
 ### 与Eclipse集成
 
-When developing using **Mixin**, you can use the **Mixin Annotation Processor**
-within Eclipse to provide context-sensitive errors and warnings to help you more
-easily troubleshoot your mixins. To do so:
+在使用Mixin进行开发时，您可以在Eclipse中使用Mixin注解处理器来提供上下文敏感的错误和警告，以帮助您更轻松地排查Mixin中的问题。操作如下：
 
-1. Run the `gradle build` command to generate the mixin jar
-2. Open the properties of your eclipse project and navigate to `Java Compiler`
-    -> `Annotation Processing` -> `Factory Path`  
+1. 运行`gradle build`命令来导入mixin.jar包。
+2. 打开Eclipse项目的属性，然后导航到`Java Compiler`-> `Annotation Processing` -> `Factory Path`  
 3. Check the `Enable project specific settings` checkbox
 4. Click the `Add External JARs` button and select the generated mixin jar with
  the suffix **-processor** (hint: it should be in `Mixin/build/libs`)
