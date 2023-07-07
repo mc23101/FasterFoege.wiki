@@ -5,7 +5,7 @@
 **Mixin** 是Java的一个trait/Mixin框架它使用 [ASM](https://asm.ow2.io/)，并通过一组可插入的内置或用户提供的服务与运行时类加载过程挂钩。
 内置服务目前支持`Mojang`的`LegacyLauncher`系统，尽管这已经被cpw的`ModLauncher`所取代，后者具有更大的可扩展性，并且支持Java 8及更高版本。
 
-### 文档
+### 英文文档
 
 **Mixin**的英文文档可以在 [Wiki](https://github.com/SpongePowered/Mixin/wiki)中查看。
 
@@ -20,26 +20,15 @@ Mixin二进制文件可通过[Jenkins](https://jenkins.liteloader.com/view/Other
 * https://repo.spongepowered.org/repository/maven-public/ - SNAPHOT和RELEASE版本
 * https://files.minecraftforge.net/maven/ - 只有RELEASE版本
 
-### Tooling
+### 工具
 
-For handling obfuscation tasks, Mixin provides an [Annotation Processor](https://github.com/SpongePowered/Mixin/wiki/Using-the-Mixin-Annotation-Processor)
-which works at compile time to generate obfuscation mappings for your toolchain
-to apply. If using Gradle 5 or later, annotation processors are no longer
-automatically loaded from `compile` configurations and must be specified
-explicitly via `annotationProcessor` configurations. For this purpose, Mixin
-provides "fat jar" artefacts containing all required dependencies via the
-`:processor` classifier. For example if your build uses the dependency
-`org.spongepowered:mixin:1.2.3` then your annotationProcessor configuration
-should specify dependency `org.spongepowered:mixin:1.2.3:processor`.
+Mixin提供了一个[注解处理器](https://github.com/SpongePowered/Mixin/wiki/Using-the-Mixin-Annotation-Processor)，用于处理混淆任务。它在编译时工作，为您的工具链生成混淆映射，以供应用。
 
-If you are using Mixin in a [Minecraft Forge](https://minecraftforge.net/)
-project then the [MixinGradle](https://github.com/SpongePowered/MixinGradle)
-plugin can be used to simplify the configuration of the Mixin Annotation
-Processor. It provides a simple syntax for configuring the Mixin AP for your
-project, see the [MixinGradle README](https://github.com/SpongePowered/MixinGradle/blob/master/README.md)
-for how to configure MixinGradle.  
+如果使用Gradle 5或更高版本，注解处理器不再自动从`compile`配置中加载，而必须通过`annotationProcessor`配置显式指定。为此，Mixin提供了包含所有所需依赖项的“fat.jar”构件，通过`:processor`分类器进行标识。例如，如果您的构建使用依赖项`org.spongepowered:mixin:1.2.3`，那么您的`annotationProcessor`配置应指定依赖项`org.spongepowered:mixin:1.2.3:processor`。
 
-### Integration with Eclipse
+如果您在[Minecraft Forge](https://minecraftforge.net/)项目中使用Mixin，则可以使用[MixinGradle](https://github.com/SpongePowered/MixinGradle)插件来简化Mixin注解处理器的配置。它提供了一个简单的语法来配置您的项目的Mixin AP，请参阅[MixinGradle README](https://github.com/SpongePowered/MixinGradle/blob/master/README.md)以了解如何配置MixinGradle。
+
+### 与Eclipse集成
 
 When developing using **Mixin**, you can use the **Mixin Annotation Processor**
 within Eclipse to provide context-sensitive errors and warnings to help you more
@@ -61,15 +50,10 @@ easily troubleshoot your mixins. To do so:
    find it please follow the discord link below). 
 9. Click `OK` to apply the changes
 
-### Integration with IntelliJ IDEA
+### 与IDEA集成
 
 Enhanced functionality for working with **Mixin** in IntelliJ IDEA is available
 via the [Minecraft Development for IntelliJ IDEA](https://plugins.jetbrains.com/idea/plugin/8327)
 plugin developed by [DemonWav](https://github.com/demonwav).  
 
-### Version History
-
-[Specifying the `minVersion` property in your configurations](https://github.com/SpongePowered/Mixin/wiki/PSA-Forward-Compatibility-Features-in-Mixin)
-is extrememly important. The following version history can be used to determine
-when features were introduced (and sometimes when major bugs are squashed) in
-order to help you determine which `minVersion` you should specify.
+### Mixin中文wiki
