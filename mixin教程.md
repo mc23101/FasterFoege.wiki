@@ -55,7 +55,7 @@ Mixin提供了一个[注解处理器](https://github.com/SpongePowered/Mixin/wik
 按顺序阅读这些主题旨在提供对Mixin功能的概述，从基础知识开始逐步深入到更复杂的主题。建议您在开始使用Mixins之前阅读所有这些主题。
 
 - [Mixin简介 - 理解Mixin架构](https://github.com/mc23101/FasterFoege/wiki/mixin%E6%95%99%E7%A8%8B1-%E7%90%86%E8%A7%A3Mixin%E6%9E%B6%E6%9E%84)
-- [Mixin简介 - Mixin环境]()
-- [Mixin简介 - Mixin中的混淆]()
-- [Mixin简介 - 解决方法签名冲突]()
-- [Mixin简介 - 覆盖方法]()
+- [Mixin简介 - Mixin环境](https://github.com/mc23101/FasterFoege/wiki/mixin%E6%95%99%E7%A8%8B2-Mixin%E7%8E%AF%E5%A2%83)
+- [Mixin简介 - Mixin中的混淆](https://github.com/mc23101/FasterFoege/wiki/mixin%E6%95%99%E7%A8%8B3-Mixin%E4%B8%AD%E7%9A%84%E6%B7%B7%E6%B7%86)
+- [Mixin简介 - 解决方法签名冲突](https://github.com/mc23101/FasterFoege/wiki/mixin%E6%95%99%E7%A8%8B4-%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95%E7%AD%BE%E5%90%8D%E5%86%B2%E7%AA%81)
+- [Mixin简介 - 覆盖方法](https://github.com/mc23101/FasterFoege/wiki/mixin%E6%95%99%E7%A8%8B5-%E8%A6%86%E7%9B%96%E6%96%B9%E6%B3%95)
